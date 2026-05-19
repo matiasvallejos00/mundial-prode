@@ -1,0 +1,52 @@
+# ==========================================
+#  SECRETOS Y CONFIGURACIONES (NUNCA SUBIR)
+# ==========================================
+**/appsettings.json
+**/appsettings.Development.json
+**/appsettings.Production.json
+.env
+.env.*
+
+# ==========================================
+#  .NET / C# (BACKEND)
+# ==========================================
+# Carpetas de compilación e intermedias
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+**/publish/
+
+# Archivos de usuario y caché de VS / Rider
+.vs/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================================
+#  NODE / REACT (FRONTEND)
+# ==========================================
+# Dependencias y carpetas de producción
+**/node_modules/
+**/dist/
+**/build/
+.npm
+.eslintcache
+
+# ==========================================
+#  BASES DE DATOS (POR SI ACASO)
+# ==========================================
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ==========================================
+#  SISTEMA OPERATIVO Y LOGS
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

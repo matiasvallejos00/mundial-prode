@@ -1,0 +1,48 @@
+services:
+  - type: web
+    name: prode-mundial-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    envVars:
+      - key: ConnectionStrings__DefaultConnection
+        sync: false          # Set manually in Render dashboard
+      - key: Jwt__Key
+        sync: false          # Set manually — use 64+ random chars
+      - key: Jwt__Issuer
+        value: MundialProde
+      - key: Jwt__Audience
+        value: MundialProdeUsers
+      - key: SuperUsers__0
+        sync: false          # Your admin email
+      - key: App__Url
+        sync: false          # Your Vercel frontend URL, e.g. https://prode.vercel.app
+      - key: Features__SimulateEnabled
+        value: "false"
+      - key: ApiFootball__ApiKey
+        sync: false
+      - key: ApiFootball__SyncEnabled
+        value: "false"
+      - key: ApiFootball__WorldCupLeagueId
+        value: "1"
+      - key: ApiFootball__WorldCupSeason
+        value: "2026"
+      - key: ApiFootball__DailyRequestLimit
+        value: "100"
+      - key: ApiFootball__SafeRequestLimit
+        value: "85"
+      - key: MercadoPago__DonateLink
+        sync: false          # Your MercadoPago link
+      - key: Email__Provider
+        value: smtp
+      - key: Email__From
+        sync: false
+      - key: Email__SmtpHost
+        value: smtp.gmail.com
+      - key: Email__SmtpPort
+        value: "587"
+      - key: Email__Username
+        sync: false
+      - key: Email__Password
+        sync: false

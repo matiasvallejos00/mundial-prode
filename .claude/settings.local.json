@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/matia/.claude/projects/c--Users-matia-OneDrive-Desktop-Prode/**)",
+      "Bash(npx vite *)",
+      "Bash(dotnet build *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
