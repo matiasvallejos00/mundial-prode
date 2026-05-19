@@ -1,5 +1,5 @@
 # ── Build stage ───────────────────────────────────────────────────────────────
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 WORKDIR /src
 COPY *.csproj .
 RUN dotnet restore
@@ -9,7 +9,7 @@ RUN dotnet publish -c Release -o /app
 # ── Runtime stage ─────────────────────────────────────────────────────────────
 # Usamos la imagen Debian completa en vez de la minimalista
 # para tener ca-certificates y poder hacer HTTPS hacia api-football
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
 
 # Instalar ca-certificates para que HTTPS funcione desde el contenedor
